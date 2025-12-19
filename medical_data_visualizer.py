@@ -22,12 +22,10 @@ print(df.columns)
 # Ver tipos de datos
 print(df.dtypes)
 
-# Commented out IPython magic to ensure Python compatibility.
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-# Esto me permite ver las gráficas dentro del notebook
 # %matplotlib inline
 
 # Calculando BMI y creando columna overweight
